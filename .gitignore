@@ -1,0 +1,14 @@
+node_modules/
+*.log
+*.local
+
+# Generated frontend output
+client/dist/
+
+# Local application data
+server/*.db
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
